@@ -252,4 +252,3 @@ PYTHONPATH=src python -m pytest tests/ -v
 | PyTorch            | 2.4.0+cu121           |
 | Python             | 3.10.18               |
 
-
